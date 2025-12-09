@@ -28,11 +28,11 @@ function Challenge1() {
 
   // 4️⃣ Handle new comment submit
   const handleAddComment = (e) => {
-    e.preventDefault(); // form submit pe page reload mat karo
+    e.preventDefault(); // don't relaod the page when form is submitted
 
     if (newComment.trim() === "") return; // empty mat add karo
 
-    // comments array me new comment add karo
+    // add comments in a new comment array
     setComments(prevComments => [...prevComments, newComment.trim()]);
     setNewComment(""); // input clear
   };
